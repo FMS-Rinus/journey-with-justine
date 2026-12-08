@@ -1,16 +1,12 @@
 {
   "stories": [
     {
-      "name": "The Tasting Room",
-      "place": "[Wine estate]",
-      "kind": "Wine & hospitality",
       "src": "/assets/photos/tasting-lounge.jpg",
-      "pos": "50% 40%",
-      "hero": "/assets/photos/candlelit-dinner.jpg",
-      "heroPos": "50% 60%",
+      "place": "[Wine estate]",
       "alt": "A candlelit long-table dinner",
-      "tone": "#9B5E4A",
+      "name": "Winelands",
       "intro": "Long tables, candlelight and wines worth slowing down for — an estate told through its small, golden details.",
+      "tone": "#9B5E4A",
       "gallery": [
         {
           "src": "/assets/photos/rose-lawn.jpg",
@@ -27,19 +23,19 @@
           "alt": "A tasting in the lounge",
           "pos": "50% 40%"
         }
-      ]
+      ],
+      "pos": "50% 40%",
+      "kind": "Wine & Hospitality",
+      "heroPos": "50% 60%",
+      "hero": "/assets/photos/candlelit-dinner.jpg"
     },
     {
-      "name": "Stonewood Cabin",
-      "place": "Bainskloof Pass",
-      "kind": "Luxury stay",
       "src": "/assets/photos/stonewood-cabin.jpg",
-      "pos": "50% 40%",
-      "hero": "/assets/photos/stonewood-aerial.jpg",
-      "heroPos": "50% 55%",
+      "place": "Bainskloof Pass",
       "alt": "Stonewood Mountain Cabin from the air",
-      "tone": "#A7835B",
+      "name": "Cabins",
       "intro": "Nestled between stunning mountains on the iconic Bainskloof Pass — a cabin guaranteed to take your breath away.",
+      "tone": "#A7835B",
       "gallery": [
         {
           "src": "/assets/photos/deck-tea.jpg",
@@ -61,19 +57,19 @@
           "alt": "Justine on the balcony beneath the timber pergola",
           "pos": "50% 40%"
         }
-      ]
+      ],
+      "pos": "50% 40%",
+      "kind": "Luxury stay",
+      "heroPos": "50% 55%",
+      "hero": "/assets/photos/stonewood-aerial.jpg"
     },
     {
-      "name": "Lakeside Cabin",
-      "place": "[Location]",
-      "kind": "Cabin stay",
       "src": "/assets/photos/lakeside-walk.jpg",
-      "pos": "45% 50%",
-      "hero": "/assets/photos/lakeside-aerial.jpg",
-      "heroPos": "50% 55%",
+      "place": "[Location]",
       "alt": "A log cabin on stilts over a still lake beneath mountains",
-      "tone": "#8A6A48",
+      "name": "Forest & Mountain",
       "intro": "A log cabin on stilts over still water, with the mountains glowing gold at first light — the kind of quiet that stays with you.",
+      "tone": "#8A6A48",
       "gallery": [
         {
           "src": "/assets/photos/lakeside-sunrise.jpg",
@@ -90,32 +86,32 @@
           "alt": "Reading by the stairs with a glass of red",
           "pos": "55% 60%"
         }
-      ]
-    },
-    {
-      "name": "Safari Mornings",
-      "place": "[Lodge name]",
-      "kind": "Bush stay",
-      "src": "/assets/photos/safari-breakfast.jpg",
+      ],
       "pos": "45% 50%",
-      "hero": "/assets/photos/safari-breakfast.jpg",
-      "heroPos": "50% 40%",
-      "alt": "Breakfast on a deck in the bush",
-      "tone": "#B07A52",
-      "intro": "Red earth, quiet bush and breakfast on the deck — the unhurried rhythm of a morning in the wild.",
-      "gallery": []
-    },
-    {
-      "name": "Route 62",
-      "place": "Western Cape",
-      "kind": "Road trip",
-      "src": "/assets/photos/route-62.jpg",
-      "pos": "45% 50%",
-      "hero": "/assets/photos/gravel-road.jpg",
+      "kind": "Cabin stay",
       "heroPos": "50% 55%",
+      "hero": "/assets/photos/lakeside-aerial.jpg"
+    },
+    {
+      "src": "/assets/photos/safari-breakfast.jpg",
+      "place": "[Lodge name]",
+      "alt": "Breakfast on a deck in the bush",
+      "name": "Safari Lodges",
+      "intro": "Red earth, quiet bush and breakfast on the deck — the unhurried rhythm of a morning in the wild.",
+      "tone": "#B07A52",
+      "gallery": [],
+      "pos": "45% 50%",
+      "kind": "Bush stay",
+      "heroPos": "50% 40%",
+      "hero": "/assets/photos/safari-breakfast.jpg"
+    },
+    {
+      "src": "/assets/photos/route-62.jpg",
+      "place": "Western Cape",
       "alt": "Justine sitting on an empty gravel road through the Karoo",
-      "tone": "#8C8676",
+      "name": "Route 62",
       "intro": "Wide skies, empty roads and the freedom of the open Karoo — a journey along one of South Africa’s most iconic routes.",
+      "tone": "#8C8676",
       "gallery": [
         {
           "src": "/assets/photos/barrydale-route-62.jpg",
@@ -132,32 +128,32 @@
           "alt": "Justine at the Route 62 sign",
           "pos": "45% 50%"
         }
-      ]
+      ],
+      "pos": "45% 50%",
+      "kind": "Road trip",
+      "heroPos": "50% 55%",
+      "hero": "/assets/photos/gravel-road.jpg"
     },
     {
-      "name": "Coastal Escape",
-      "place": "[Location]",
-      "kind": "Seaside stay",
       "src": "/assets/photos/coastal-bike.jpg",
-      "pos": "35% 50%",
-      "hero": "/assets/photos/coastal-bike.jpg",
-      "heroPos": "50% 40%",
+      "place": "[Location]",
       "alt": "Justine cycling a coastal path towards the sea",
-      "tone": "#7E8C8A",
+      "name": "Coastal Escape",
       "intro": "Salt air, wild flowers and a bicycle on a gravel path — the slow, windswept joy of a stay by the sea.",
-      "gallery": []
+      "tone": "#7E8C8A",
+      "gallery": [],
+      "pos": "35% 50%",
+      "kind": "Seaside stay",
+      "heroPos": "50% 40%",
+      "hero": "/assets/photos/coastal-bike.jpg"
     },
     {
-      "name": "Desert Hideaway",
-      "place": "[Location]",
-      "kind": "Stay",
       "src": "/assets/photos/desert-hideaway.jpg",
-      "pos": "55% 50%",
-      "hero": "/assets/photos/desert-hideaway.jpg",
-      "heroPos": "50% 60%",
+      "place": "[Location]",
       "alt": "A modern cabin with green shutters below a mountain",
-      "tone": "#9C6E5A",
+      "name": "Desert Hideaway",
       "intro": "Earth-toned walls, green shutters and ancient rock formations — architecture that lets the landscape lead.",
+      "tone": "#9C6E5A",
       "gallery": [
         {
           "src": "/assets/photos/desert-lounge.jpg",
@@ -169,19 +165,19 @@
           "alt": "Bathroom with a deep tub and shuttered window",
           "pos": "50% 60%"
         }
-      ]
+      ],
+      "pos": "55% 50%",
+      "kind": "Stay",
+      "heroPos": "50% 60%",
+      "hero": "/assets/photos/desert-hideaway.jpg"
     },
     {
-      "name": "Forest Glamping",
-      "place": "[Location]",
-      "kind": "Glamping",
       "src": "/assets/photos/forest-glamping.jpg",
-      "pos": "65% 50%",
-      "hero": "/assets/photos/forest-glamping.jpg",
-      "heroPos": "50% 50%",
+      "place": "[Location]",
       "alt": "Justine on a bed by a large window",
-      "tone": "#7F8A6B",
+      "name": "Forest Glamping",
       "intro": "Soft linen, big windows and the forest right outside — a stay made for doing absolutely nothing.",
+      "tone": "#7F8A6B",
       "gallery": [
         {
           "src": "/assets/photos/cozy-morning.jpg",
@@ -193,19 +189,19 @@
           "alt": "An outdoor bath in the woods at first light",
           "pos": "50% 65%"
         }
-      ]
+      ],
+      "pos": "65% 50%",
+      "kind": "Glamping",
+      "heroPos": "50% 50%",
+      "hero": "/assets/photos/forest-glamping.jpg"
     },
     {
-      "name": "Sealand",
-      "place": "Brand ambassador",
-      "kind": "Ambassadorship · Outdoor gear",
       "src": "/assets/photos/sealand-backpack.jpg",
-      "pos": "50% 50%",
-      "hero": "/assets/photos/sealand-backpack.jpg",
-      "heroPos": "50% 45%",
+      "place": "Brand ambassador",
       "alt": "Justine hiking with a Sealand backpack towards a mountain cabin",
-      "tone": "#7E8A72",
+      "name": "Sealand",
       "intro": "Where South African heritage meets modern, sustainable design in every thread — carried into the mountains on every adventure.",
+      "tone": "#7E8A72",
       "gallery": [
         {
           "src": "/assets/photos/passport-portrait.jpg",
@@ -217,19 +213,19 @@
           "alt": "Hiking with the Sealand backpack",
           "pos": "50% 50%"
         }
-      ]
+      ],
+      "pos": "50% 50%",
+      "kind": "Ambassadorship · Outdoor gear",
+      "heroPos": "50% 45%",
+      "hero": "/assets/photos/sealand-backpack.jpg"
     },
     {
-      "name": "Winelands Pairings",
-      "place": "Cape Winelands",
-      "kind": "Wine collaborations",
       "src": "/assets/photos/vineyard-walk.jpg",
-      "pos": "50% 40%",
-      "hero": "/assets/photos/wine-zandvliet-fireside.jpg",
-      "heroPos": "50% 55%",
+      "place": "Cape Winelands",
       "alt": "Pouring shiraz beside a fireplace with a cheese board and mountain views",
-      "tone": "#8C5A44",
+      "name": "Winelands Pairings",
       "intro": "Long lunches, fireside reds and bubbles on the sand — wine styled the way it is meant to be enjoyed, with good food and better views.",
+      "tone": "#8C5A44",
       "gallery": [
         {
           "src": "/assets/photos/wine-middelvlei.jpg",
@@ -261,7 +257,11 @@
           "alt": "Four Cousins picnic flat lay",
           "pos": "50% 55%"
         }
-      ]
+      ],
+      "pos": "50% 40%",
+      "kind": "Wine collaborations",
+      "heroPos": "50% 55%",
+      "hero": "/assets/photos/wine-zandvliet-fireside.jpg"
     }
   ]
 }

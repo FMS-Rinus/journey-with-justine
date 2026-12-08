@@ -1,0 +1,34 @@
+{
+  "instagram": [
+    {
+      "src": "/assets/photos/lemon-cocktail.jpg",
+      "alt": "Justine winking with a lemon cocktail",
+      "pos": "50% 30%"
+    },
+    {
+      "src": "/assets/photos/rose-lawn.jpg",
+      "alt": "Justine with a glass of rosé",
+      "pos": "50% 40%"
+    },
+    {
+      "src": "/assets/photos/coastal-bike.jpg",
+      "alt": "Cycling by the sea",
+      "pos": "40% 55%"
+    },
+    {
+      "src": "/assets/photos/cozy-morning.jpg",
+      "alt": "Coffee in bed on a winter morning",
+      "pos": "45% 78%"
+    },
+    {
+      "src": "/assets/photos/snowy-road.jpg",
+      "alt": "Walking a snowy mountain road",
+      "pos": "50% 45%"
+    },
+    {
+      "src": "/assets/photos/lakeside-sunrise.jpg",
+      "alt": "A lakeside cabin at sunrise",
+      "pos": "50% 50%"
+    }
+  ]
+}

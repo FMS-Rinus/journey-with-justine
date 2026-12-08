@@ -1,0 +1,25 @@
+{
+  "presets": [
+    {
+      "name": "Spring Pack",
+      "price": "[R PRICE]",
+      "filter": "saturate(1.1) brightness(1.07) contrast(0.96) hue-rotate(-8deg)",
+      "link": "",
+      "blurb": "Soft, airy light with fresh greens — made for gardens, florals and bright mornings."
+    },
+    {
+      "name": "Summer Pack",
+      "price": "[R PRICE]",
+      "filter": "sepia(0.22) saturate(1.3) contrast(1.05) brightness(1.03)",
+      "link": "",
+      "blurb": "Warm golden tones and sun-kissed skin for beaches, pools and long evenings."
+    },
+    {
+      "name": "Ultimate Pack",
+      "price": "[R PRICE]",
+      "filter": "sepia(0.12) contrast(1.12) saturate(1.08) brightness(0.98)",
+      "link": "",
+      "blurb": "Every look in one collection — the complete Journey with Justine edit."
+    }
+  ]
+}

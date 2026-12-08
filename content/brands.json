@@ -1,0 +1,80 @@
+{
+  "brands": [
+    {
+      "name": "Toyota",
+      "logo": "/assets/brands/toyota.png",
+      "w": 108,
+      "h": 78
+    },
+    {
+      "name": "Middelvlei",
+      "logo": "/assets/brands/middelvlei.png",
+      "w": 122,
+      "h": 78
+    },
+    {
+      "name": "Durbanville Hills",
+      "logo": "/assets/brands/durbanville-hills.png",
+      "w": 122,
+      "h": 78
+    },
+    {
+      "name": "Pierre Jourdan",
+      "logo": "/assets/brands/pierre-jourdan.png",
+      "w": 133,
+      "h": 74
+    },
+    {
+      "name": "Sealand",
+      "logo": "/assets/brands/sealand.png",
+      "w": 138,
+      "h": 36
+    },
+    {
+      "name": "Stellenview",
+      "logo": "/assets/brands/stellenview.png",
+      "w": 70,
+      "h": 78
+    },
+    {
+      "name": "Zandvliet",
+      "logo": "/assets/brands/zandvliet.png",
+      "w": 158,
+      "h": 43
+    },
+    {
+      "name": "Christina",
+      "logo": null
+    },
+    {
+      "name": "Four Cousins",
+      "logo": "/assets/brands/four-cousins.png",
+      "w": 116,
+      "h": 42
+    },
+    {
+      "name": "Waterford Estate",
+      "logo": "/assets/brands/waterford.png",
+      "w": 97,
+      "h": 78
+    },
+    {
+      "name": "Breeland Kelder",
+      "logo": "/assets/brands/breeland-kelder.png",
+      "w": 76,
+      "h": 84
+    },
+    {
+      "name": "Stonewood Mountain Cabin",
+      "logo": "/assets/brands/stonewood.png",
+      "w": 63,
+      "h": 78
+    },
+    {
+      "name": "Ceres Rail Company",
+      "logo": "/assets/brands/ceres-rail-company.png",
+      "w": 120,
+      "h": 75
+    }
+  ]
+}

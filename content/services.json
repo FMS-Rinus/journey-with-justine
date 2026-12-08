@@ -1,0 +1,60 @@
+{
+  "services": [
+    {
+      "title": "Stay Features",
+      "img": {
+        "src": "/assets/photos/hanging-chair.jpg",
+        "alt": "Justine in a hanging chair on a sunlit deck",
+        "pos": "50% 45%"
+      },
+      "text": "Immersive photo and film stories of your property — the rooms, the light and the moments guests come back for.",
+      "items": [
+        "On-site shoot, day to golden hour",
+        "Edited image gallery for your own use",
+        "Instagram Reels, posts and stories"
+      ]
+    },
+    {
+      "title": "Photo & Film",
+      "img": {
+        "src": "/assets/photos/tasting-lounge.jpg",
+        "alt": "Justine at a wine tasting",
+        "pos": "50% 40%"
+      },
+      "text": "High-definition imagery and short-form film for your own channels, website and campaigns.",
+      "items": [
+        "Lifestyle and detail photography",
+        "Short-form film and cut-downs",
+        "Usage rights agreed upfront"
+      ]
+    },
+    {
+      "title": "Aerial Stories",
+      "img": {
+        "src": "/assets/photos/stonewood-aerial.jpg",
+        "alt": "Drone view of a mountain cabin",
+        "pos": "50% 50%"
+      },
+      "text": "Drone footage that shows the scale and setting of a destination the way guests imagine it.",
+      "items": [
+        "Aerial stills and video",
+        "Landscape and property reveals",
+        "Planned around weather and light"
+      ]
+    },
+    {
+      "title": "Ambassadorship",
+      "img": {
+        "src": "/assets/photos/patio-coffee.jpg",
+        "alt": "Justine with coffee on a styled patio couch",
+        "pos": "50% 40%"
+      },
+      "text": "Long-term partnerships, co-branded campaigns and events that grow with your brand.",
+      "items": [
+        "Ongoing content calendar",
+        "Multi-brand campaigns and competitions",
+        "Event and launch coverage"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "stamps": [
+    {
+      "top": "Lakeside",
+      "big": "Cabin",
+      "bottom": "Checked in",
+      "story": "Lakeside Cabin"
+    },
+    {
+      "top": "Winelands",
+      "big": "Pairings",
+      "bottom": "Cape Winelands",
+      "story": "Winelands Pairings"
+    },
+    {
+      "top": "Sealand",
+      "big": "Ambassador",
+      "bottom": "Outdoor gear",
+      "story": "Sealand"
+    },
+    {
+      "top": "The coast",
+      "big": "Escape",
+      "bottom": "By the sea",
+      "story": "Coastal Escape"
+    },
+    {
+      "top": "Desert",
+      "big": "Hideaway",
+      "bottom": "Arrived",
+      "story": "Desert Hideaway"
+    },
+    {
+      "top": "Forest",
+      "big": "Glamping",
+      "bottom": "Slow mornings",
+      "story": "Forest Glamping"
+    }
+  ]
+}

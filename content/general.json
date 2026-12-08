@@ -1,0 +1,50 @@
+{
+  "email": "collab@journeywithjustine.co.za",
+  "instagramHandle": "@journeywithjustine",
+  "instagramUrl": "https://www.instagram.com/journeywithjustine/",
+  "location": "Cape Winelands, South Africa",
+  "locationShort": "Cape Winelands, SA",
+  "followers": "5.4K",
+  "partners": "13",
+  "heroTagline": "Travel & Lifestyle Stories",
+  "heroPlace": "Cape Winelands · South Africa",
+  "statement": "Some places you never truly see until you slow down. Every stay holds a story — in the light, the stillness and the small details guests carry home.",
+  "statementKeys": [
+    "places",
+    "slow",
+    "story",
+    "light,",
+    "stillness",
+    "details",
+    "home."
+  ],
+  "storiesTitle": "Choose your story",
+  "storiesIntro": "Keep scrolling to travel through the work. Click any place to step inside.",
+  "servicesTitle": "Ways to work together",
+  "servicesNote": "Shoot anywhere — from the Winelands to the Karoo and beyond. Every story is planned around light, location and your guests.",
+  "aboutLead": "I'm Justine Otto, a travel and lifestyle content creator based in the Cape Winelands.",
+  "aboutBody": "I create photography and film that capture how a place feels — the light, the stillness and the small details guests remember long after they leave. Every collaboration is planned with care and delivered on time.",
+  "instaTitle": "Life between the stories",
+  "presetsIntro": "The warm, natural tones behind my work — Lightroom presets for your own photos.",
+  "bucketEyebrow": "The insider guide",
+  "bucketTitle": "Justine's Bucket List",
+  "bucketScript": "the places I keep going back to",
+  "bucketIntro": "My favourite hikes, wine farms, cabins, lodges, restaurants, bars and beaches across South Africa — tap a province to zoom in.",
+  "contactTitle": "Tell your story with total care",
+  "contactIntro": "Tell me about your property or brand and what you'd love guests to feel. I'll come back to you within two working days.",
+  "places": [
+    "Bainskloof Pass",
+    "Stellenbosch",
+    "Breedekloof",
+    "Route 62",
+    "Ceres",
+    "The Karoo",
+    "Western Cape"
+  ],
+  "interests": [
+    "Stay feature",
+    "Photo & film",
+    "Aerial",
+    "Ambassadorship"
+  ]
+}

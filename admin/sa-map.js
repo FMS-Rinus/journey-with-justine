@@ -17,9 +17,11 @@
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap contributors' }).addTo(this.map);
       if (p) this.marker = L.marker(p).addTo(this.map);
       this.map.on('click', function (e) { self.place(e.latlng.lat, e.latlng.lng); });
+      // the map is drawn while its card may still be folded shut: redraw whenever it gets its real size
       setTimeout(function () { self.map.invalidateSize(); }, 300);
+      if (window.ResizeObserver) { this.ro = new ResizeObserver(function () { if (self.map) self.map.invalidateSize(); }); this.ro.observe(this.el); }
     },
-    componentWillUnmount: function () { if (this.map) this.map.remove(); },
+    componentWillUnmount: function () { if (this.ro) this.ro.disconnect(); if (this.map) this.map.remove(); },
     search: function (e) {
       if (e) e.preventDefault();
       var self = this, q = this.state.q.trim(); if (!q) return;

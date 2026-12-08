@@ -1,0 +1,266 @@
+# Journey With Justine — dashboard settings
+backend:
+  name: github
+  repo: FMS-Rinus/journey-with-justine
+  branch: main
+  commit_messages:
+    update: "Dashboard: updated {{slug}}"
+    uploadMedia: "Dashboard: uploaded {{path}}"
+
+local_backend: true   # only used when testing on a computer
+site_url: https://journeywithjustine.netlify.app
+display_url: https://journeywithjustine.netlify.app
+logo_url: /favicon.png
+media_folder: assets/uploads
+public_folder: /assets/uploads
+editor:
+  preview: false
+
+collections:
+  - name: website
+    label: Website
+    label_singular: section
+    description: "Pick a section, make your changes and click Publish. The live site updates in about a minute."
+    editor: { preview: false }
+    files:
+      # ---------------------------------------------------------------- BUCKET LIST
+      - name: bucket
+        label: "1 · Bucket list map"
+        file: content/bucket.json
+        fields:
+          - label: Places
+            name: bucket
+            widget: list
+            label_singular: place
+            summary: "{{fields.name}} · {{fields.area}}"
+            hint: "Each place becomes a pin on the map. Switch 'Show on the map' off to hide one without deleting it."
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - label: "Province"
+                name: province
+                widget: select
+                options:
+                  - { label: "Western Cape", value: WC }
+                  - { label: "Eastern Cape", value: EC }
+                  - { label: "Northern Cape", value: NC }
+                  - { label: "Free State", value: FS }
+                  - { label: "KwaZulu-Natal", value: KZN }
+                  - { label: "Gauteng", value: GP }
+                  - { label: "Limpopo", value: LP }
+                  - { label: "Mpumalanga", value: MP }
+                  - { label: "North West", value: NW }
+              - label: "Type"
+                name: category
+                widget: select
+                options:
+                  - { label: "Hike", value: hike }
+                  - { label: "Wine farm", value: wine }
+                  - { label: "Cabin", value: cabin }
+                  - { label: "Lodge", value: lodge }
+                  - { label: "Restaurant or bar", value: food }
+                  - { label: "Beach", value: beach }
+              - { label: "Town or area", name: area, widget: string, required: false, hint: "e.g. Franschhoek" }
+              - { label: "Where is it?", name: location, widget: samap, hint: "Search for the place, then tap the map to fine-tune the pin." }
+              - { label: "Photo", name: photo, widget: image, required: false, hint: "Shown when someone hovers over or taps the pin" }
+              - { label: "Describe the photo", name: alt, widget: string, required: false }
+              - { label: "Justine's tip", name: tip, widget: text, required: false, hint: "One or two lines: what to order, when to go, which trail" }
+              - { label: "Website", name: link, widget: string, required: false, hint: "Full link, starting with https://" }
+              - label: "Been there?"
+                name: status
+                widget: select
+                default: loved
+                options:
+                  - { label: "Been & loved", value: loved }
+                  - { label: "On my list", value: next }
+              - { label: "Show on the map", name: show, widget: boolean, default: true }
+
+      # ---------------------------------------------------------------- TEXT
+      - name: general
+        label: "2 · Text, contact & numbers"
+        file: content/general.json
+        fields:
+          - { label: "Email address", name: email, widget: string }
+          - { label: "Instagram handle", name: instagramHandle, widget: string }
+          - { label: "Instagram link", name: instagramUrl, widget: string }
+          - { label: "Location (long)", name: location, widget: string }
+          - { label: "Location (short)", name: locationShort, widget: string }
+          - { label: "Instagram followers", name: followers, widget: string, hint: "e.g. 5.4K" }
+          - { label: "Number of brand partners", name: partners, widget: string }
+          - { label: "Passport cover — tagline", name: heroTagline, widget: string }
+          - { label: "Passport cover — place", name: heroPlace, widget: string }
+          - { label: "Big statement", name: statement, widget: text }
+          - label: "Statement — words that light up"
+            name: statementKeys
+            widget: list
+            hint: "Type each word exactly as it appears in the statement, including any comma or full stop."
+            field: { label: Word, name: word, widget: string }
+          - { label: "Stories — heading", name: storiesTitle, widget: string }
+          - { label: "Stories — intro", name: storiesIntro, widget: text }
+          - { label: "Services — heading", name: servicesTitle, widget: string }
+          - { label: "Services — note under the brands", name: servicesNote, widget: text }
+          - { label: "Bucket list — small heading", name: bucketEyebrow, widget: string }
+          - { label: "Bucket list — title", name: bucketTitle, widget: string }
+          - { label: "Bucket list — script line", name: bucketScript, widget: string }
+          - { label: "Bucket list — intro", name: bucketIntro, widget: text }
+          - { label: "About — first sentence (dark)", name: aboutLead, widget: text }
+          - { label: "About — rest (lighter)", name: aboutBody, widget: text }
+          - { label: "Instagram section — heading", name: instaTitle, widget: string }
+          - { label: "Presets — intro", name: presetsIntro, widget: text }
+          - { label: "Enquire — heading", name: contactTitle, widget: string }
+          - { label: "Enquire — intro", name: contactIntro, widget: text }
+          - label: "Places in the moving ticker"
+            name: places
+            widget: list
+            field: { label: Place, name: place, widget: string }
+          - label: "Enquiry form — 'I'm interested in' options"
+            name: interests
+            widget: list
+            field: { label: Option, name: option, widget: string }
+
+      # ---------------------------------------------------------------- STORIES
+      - name: stories
+        label: "3 · Stories"
+        file: content/stories.json
+        fields:
+          - label: Stories
+            name: stories
+            widget: list
+            label_singular: story
+            summary: "{{fields.name}} · {{fields.kind}}"
+            hint: "Drag to reorder. They appear in this order in the sideways scroll."
+            fields:
+              - { label: "Name", name: name, widget: string, hint: "Passport stamps link to a story by this name" }
+              - { label: "Place", name: place, widget: string, required: false }
+              - { label: "Type", name: kind, widget: string, hint: "e.g. Luxury stay, Wine & hospitality" }
+              - { label: "Card photo", name: src, widget: image }
+              - { label: "Describe the card photo", name: alt, widget: string }
+              - { label: "Big photo inside the story", name: hero, widget: image, required: false, hint: "Leave empty to use the card photo" }
+              - { label: "Intro", name: intro, widget: text }
+              - { label: "Write-up", name: writeup, widget: text, required: false }
+              - { label: "Deliverables", name: deliverables, widget: string, required: false, hint: "e.g. Photos · Reels · Stories" }
+              - { label: "Year", name: year, widget: string, required: false }
+              - label: "Gallery"
+                name: gallery
+                widget: list
+                required: false
+                label_singular: photo
+                summary: "{{fields.alt}}"
+                fields:
+                  - { label: Photo, name: src, widget: image }
+                  - { label: "Describe the photo", name: alt, widget: string }
+                  - { label: "Focus point", name: pos, widget: string, required: false, default: "50% 50%", hint: "Which part stays in view when cropped: left-right% top-bottom%. 50% 50% is the centre." }
+              - { label: "Accent colour", name: tone, widget: color, required: false, default: "#8C7A64" }
+              - { label: "Card photo focus point", name: pos, widget: string, required: false, default: "50% 50%" }
+              - { label: "Big photo focus point", name: heroPos, widget: string, required: false, default: "50% 50%" }
+
+      # ---------------------------------------------------------------- STAMPS
+      - name: stamps
+        label: "4 · Passport stamps"
+        file: content/stamps.json
+        fields:
+          - label: "Stamps (page 2 onwards)"
+            name: stamps
+            widget: list
+            label_singular: stamp
+            summary: "{{fields.top}} {{fields.big}}"
+            hint: "Six stamps fit on a page; a new page is added automatically. Page 1's four stamps are part of the design."
+            fields:
+              - { label: "Small text on top", name: top, widget: string }
+              - { label: "Big word", name: big, widget: string }
+              - { label: "Small text at the bottom", name: bottom, widget: string }
+              - label: "Opens this story"
+                name: story
+                widget: relation
+                collection: website
+                file: stories
+                search_fields: ["stories.*.name"]
+                value_field: "stories.*.name"
+                display_fields: ["stories.*.name"]
+
+      # ---------------------------------------------------------------- SERVICES
+      - name: services
+        label: "5 · Services"
+        file: content/services.json
+        fields:
+          - label: Services
+            name: services
+            widget: list
+            label_singular: service
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - label: Photo
+                name: img
+                widget: object
+                fields:
+                  - { label: Photo, name: src, widget: image }
+                  - { label: "Describe the photo", name: alt, widget: string }
+                  - { label: "Focus point", name: pos, widget: string, required: false, default: "50% 50%" }
+              - { label: Description, name: text, widget: text }
+              - label: "What's included"
+                name: items
+                widget: list
+                field: { label: Item, name: item, widget: string }
+
+      # ---------------------------------------------------------------- BRANDS
+      - name: brands
+        label: "6 · Brand partners"
+        file: content/brands.json
+        fields:
+          - label: Brands
+            name: brands
+            widget: list
+            label_singular: brand
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Logo, name: logo, widget: image, required: false, hint: "A PNG with a transparent background. It is shown in the site's cream colour automatically." }
+              - { label: "Logo width (px)", name: w, widget: number, value_type: int, required: false, default: 110 }
+              - { label: "Logo height (px)", name: h, widget: number, value_type: int, required: false, default: 60 }
+
+      # ---------------------------------------------------------------- TESTIMONIALS
+      - name: testimonials
+        label: "7 · Kind words"
+        file: content/testimonials.json
+        fields:
+          - label: Testimonials
+            name: testimonials
+            widget: list
+            label_singular: testimonial
+            summary: "{{fields.by}}"
+            fields:
+              - { label: Quote, name: text, widget: text }
+              - { label: "Who said it", name: by, widget: string, hint: "Testimonials without a name stay hidden" }
+
+      # ---------------------------------------------------------------- PRESETS
+      - name: presets
+        label: "8 · Presets"
+        file: content/presets.json
+        fields:
+          - label: Presets
+            name: presets
+            widget: list
+            label_singular: preset
+            summary: "{{fields.name}} {{fields.price}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Price, name: price, widget: string, required: false, hint: "e.g. R250. Leave empty to hide." }
+              - { label: Description, name: blurb, widget: text }
+              - { label: "Shop link", name: link, widget: string, required: false, hint: "Empty = the enquiry form" }
+              - { label: "Before/after look (leave as is)", name: filter, widget: string, required: false }
+
+      # ---------------------------------------------------------------- INSTAGRAM
+      - name: instagram
+        label: "9 · Instagram photos"
+        file: content/instagram.json
+        fields:
+          - label: Photos
+            name: instagram
+            widget: list
+            label_singular: photo
+            summary: "{{fields.alt}}"
+            hint: "Six fill one row on a computer. Use 6 or 12."
+            fields:
+              - { label: Photo, name: src, widget: image }
+              - { label: "Describe the photo", name: alt, widget: string }
+              - { label: "Focus point", name: pos, widget: string, required: false, default: "50% 50%" }

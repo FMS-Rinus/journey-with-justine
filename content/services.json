@@ -1,7 +1,7 @@
 {
   "services": [
     {
-      "title": "Stay Features",
+      "title": "UGC Content ",
       "img": {
         "src": "/assets/photos/hanging-chair.jpg",
         "alt": "Justine in a hanging chair on a sunlit deck",
@@ -15,7 +15,7 @@
       ]
     },
     {
-      "title": "Photo & Film",
+      "title": "Photo & Drone",
       "img": {
         "src": "/assets/photos/tasting-lounge.jpg",
         "alt": "Justine at a wine tasting",
@@ -23,13 +23,13 @@
       },
       "text": "High-definition imagery and short-form film for your own channels, website and campaigns.",
       "items": [
-        "Lifestyle and detail photography",
-        "Short-form film and cut-downs",
-        "Usage rights agreed upfront"
+        "Conceptualisation",
+        "Photo & Drone ",
+        "Travel & Modelling"
       ]
     },
     {
-      "title": "Aerial Stories",
+      "title": "Digital Marketing",
       "img": {
         "src": "/assets/photos/stonewood-aerial.jpg",
         "alt": "Drone view of a mountain cabin",
@@ -37,9 +37,9 @@
       },
       "text": "Drone footage that shows the scale and setting of a destination the way guests imagine it.",
       "items": [
-        "Aerial stills and video",
-        "Landscape and property reveals",
-        "Planned around weather and light"
+        "Content Creation",
+        "Blogging & Posting",
+        "Giveaways & Competitions"
       ]
     },
     {
@@ -51,7 +51,7 @@
       },
       "text": "Long-term partnerships, co-branded campaigns and events that grow with your brand.",
       "items": [
-        "Ongoing content calendar",
+        "Social Media Marketing",
         "Multi-brand campaigns and competitions",
         "Event and launch coverage"
       ]

@@ -2,9 +2,9 @@
   "stories": [
     {
       "src": "/assets/photos/tasting-lounge.jpg",
-      "place": "[Wine estate]",
+      "place": "The Cellar Collection",
       "alt": "A candlelit long-table dinner",
-      "name": "Winelands",
+      "name": "Cape Winelands",
       "intro": "Long tables, candlelight and wines worth slowing down for — an estate told through its small, golden details.",
       "tone": "#9B5E4A",
       "gallery": [
@@ -31,7 +31,7 @@
     },
     {
       "src": "/assets/photos/stonewood-cabin.jpg",
-      "place": "Bainskloof Pass",
+      "place": "Woods & Mountains",
       "alt": "Stonewood Mountain Cabin from the air",
       "name": "Cabins",
       "intro": "Nestled between stunning mountains on the iconic Bainskloof Pass — a cabin guaranteed to take your breath away.",
@@ -107,9 +107,9 @@
     },
     {
       "src": "/assets/photos/route-62.jpg",
-      "place": "Western Cape",
+      "place": "Destinations",
       "alt": "Justine sitting on an empty gravel road through the Karoo",
-      "name": "Route 62",
+      "name": "South-African Road Trips",
       "intro": "Wide skies, empty roads and the freedom of the open Karoo — a journey along one of South Africa’s most iconic routes.",
       "tone": "#8C8676",
       "gallery": [
@@ -136,9 +136,9 @@
     },
     {
       "src": "/assets/photos/coastal-bike.jpg",
-      "place": "[Location]",
+      "place": "Villas & Family Focused",
       "alt": "Justine cycling a coastal path towards the sea",
-      "name": "Coastal Escape",
+      "name": "Coastal Escapes",
       "intro": "Salt air, wild flowers and a bicycle on a gravel path — the slow, windswept joy of a stay by the sea.",
       "tone": "#7E8C8A",
       "gallery": [],
@@ -149,7 +149,7 @@
     },
     {
       "src": "/assets/photos/desert-hideaway.jpg",
-      "place": "[Location]",
+      "place": "Karoo & Bushveld",
       "alt": "A modern cabin with green shutters below a mountain",
       "name": "Desert Hideaway",
       "intro": "Earth-toned walls, green shutters and ancient rock formations — architecture that lets the landscape lead.",
@@ -173,9 +173,9 @@
     },
     {
       "src": "/assets/photos/forest-glamping.jpg",
-      "place": "[Location]",
+      "place": "South-Africa",
       "alt": "Justine on a bed by a large window",
-      "name": "Forest Glamping",
+      "name": "Glamping & Camping",
       "intro": "Soft linen, big windows and the forest right outside — a stay made for doing absolutely nothing.",
       "tone": "#7F8A6B",
       "gallery": [
@@ -199,7 +199,7 @@
       "src": "/assets/photos/sealand-backpack.jpg",
       "place": "Brand ambassador",
       "alt": "Justine hiking with a Sealand backpack towards a mountain cabin",
-      "name": "Sealand",
+      "name": "Ambassadorship",
       "intro": "Where South African heritage meets modern, sustainable design in every thread — carried into the mountains on every adventure.",
       "tone": "#7E8A72",
       "gallery": [
@@ -223,7 +223,7 @@
       "src": "/assets/photos/vineyard-walk.jpg",
       "place": "Cape Winelands",
       "alt": "Pouring shiraz beside a fireplace with a cheese board and mountain views",
-      "name": "Winelands Pairings",
+      "name": "Events & Festivals",
       "intro": "Long lunches, fireside reds and bubbles on the sand — wine styled the way it is meant to be enjoyed, with good food and better views.",
       "tone": "#8C5A44",
       "gallery": [
@@ -259,7 +259,7 @@
         }
       ],
       "pos": "50% 40%",
-      "kind": "Wine collaborations",
+      "kind": "Collaborations",
       "heroPos": "50% 55%",
       "hero": "/assets/photos/wine-zandvliet-fireside.jpg"
     }

@@ -2,8 +2,8 @@
   "bucketIntro": "Noteworthy hikes, wine farms, cabins, lodges, restaurants, bars and beaches across South Africa — tap a province to zoom in.",
   "statementKeys": [
     "destination",
-    "feeling",
-    "experience ",
+    "feeling,",
+    "experience,",
     "moments",
     "changed"
   ],
